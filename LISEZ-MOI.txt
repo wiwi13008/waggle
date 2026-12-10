@@ -1,0 +1,32 @@
+JOUE AU WAGGLE – Golf de Saint-Germain-les-Olives
+==================================================
+
+Contenu du dossier « waggle »
+- index.html     : le jeu complet (dessins, règles, polices inclus)
+- manifest.json  : permet d'installer le jeu sur l'écran d'accueil du téléphone
+- sw.js          : fait marcher le jeu hors connexion après une première ouverture
+- icon-*.png, favicon.png : les icônes
+
+Mettre le jeu en ligne sur GitHub Pages (site wiwi13008.github.io)
+1. Ouvre ton dépôt « wiwi13008.github.io » sur github.com.
+2. Clique sur « Add file » puis « Upload files ».
+3. Glisse le DOSSIER « waggle » entier (pas seulement les fichiers) dans la fenêtre.
+4. En bas, clique sur « Commit changes ».
+5. Attends 1 à 2 minutes. Le jeu est en ligne à l'adresse :
+   https://wiwi13008.github.io/waggle/
+
+Variante : un dépôt séparé
+1. Crée un nouveau dépôt public nommé « waggle ».
+2. Dépose dedans le CONTENU du dossier (index.html, manifest.json, sw.js, icônes).
+3. Settings > Pages > Branch « main », dossier « / (root) » > Save.
+4. Adresse : https://wiwi13008.github.io/waggle/
+
+Installer sur un téléphone
+- iPhone (Safari) : bouton Partager > « Sur l'écran d'accueil ».
+- Android (Chrome) : menu ⋮ > « Ajouter à l'écran d'accueil » ou « Installer l'application ».
+
+Mettre à jour plus tard
+- Remplace simplement index.html par la nouvelle version (même nom, même dossier).
+- Si un téléphone affiche encore l'ancienne version, ferme le jeu et rouvre-le une fois connecté.
+
+Le record de chaque enfant est enregistré sur son propre téléphone.
