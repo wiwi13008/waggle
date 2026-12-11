@@ -30,3 +30,10 @@ Mettre à jour plus tard
 - Si un téléphone affiche encore l'ancienne version, ferme le jeu et rouvre-le une fois connecté.
 
 Le record de chaque enfant est enregistré sur son propre téléphone.
+
+Dernière version (11 décembre 2026)
+- nouvel avatar « jeune golfeur » : casquette visière devant avec écusson, polo marine à écusson et col de chemise blanc.
+- texte du score corrigé : « un mauvais trou coûte les coups joués + 3 points ».
+- conseil du trou 2 : « Gare à l'eau ! » (le trou a un grand plan d'eau, pas un ruisseau).
+- ponctuation du conseil du trou 4.
+- le score affiché se met à jour immédiatement après un mauvais trou et après une bonne réponse.
