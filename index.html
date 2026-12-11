@@ -76,7 +76,49 @@ button:focus-visible{outline:3px solid #ffd23a;outline-offset:2px}
 <div class="hud" id="hole" role="button" tabindex="0" aria-label="Menu" style="cursor:pointer"><div class="lil" style="font-size:12px;color:#ffd23a">TROU</div><div class="lil" id="holeN" style="font-size:28px;line-height:1">1</div><div class="lil" style="font-size:12px">Par 3</div><div style="font-size:9.5px;font-weight:900;color:#ffd23a;margin-top:1px">MENU</div></div>
 <div class="hud" id="qbox"><h1 id="q"></h1><div class="lil" id="tag"></div></div>
 <div class="hud" id="scorebox"><div class="lil" style="font-size:12px;color:#ffd23a">SCORE</div><div class="lil" id="score" style="font-size:26px;line-height:1">0</div><div id="rec" style="font-size:10.5px;font-weight:900;margin-top:2px">Record –</div></div>
-<div id="tip"><svg width="46" height="46" viewBox="0 0 62 62" aria-hidden="true" style="flex:none"><circle cx="31" cy="33" r="28" fill="#ffe14d" stroke="#1d3a2a" stroke-width="3"/><path d="M12 62 C12 48 21 43 31 43 C41 43 50 48 50 62Z" fill="#ff4f5e" stroke="#1d3a2a" stroke-width="3"/><circle cx="31" cy="30" r="13" fill="#ffd2a1" stroke="#1d3a2a" stroke-width="2.5"/><path d="M16 26 C16 12 46 12 46 26Z" fill="#2bb24c" stroke="#1d3a2a" stroke-width="2.5"/><path d="M44 25 h10 a2 2 0 0 1 0 4 h-12Z" fill="#2bb24c" stroke="#1d3a2a" stroke-width="2"/><circle cx="26" cy="31" r="2" fill="#1d3a2a"/><circle cx="36" cy="31" r="2" fill="#1d3a2a"/><path d="M25 36 Q31 41 37 36" stroke="#1d3a2a" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><p class="lil" id="tipTxt">Vise bien !</p></div>
+<div id="tip"><svg width="46" height="46" style="flex:none" viewBox="0 0 62 62">
+<circle cx="31" cy="33" r="28" fill="#e6f4d5" stroke="#1d3a2a" stroke-width="2.5"/>
+<!-- polo marine -->
+<path d="M12 62 C12 49 20 45 31 45 C42 45 50 49 50 62Z" fill="#274563" stroke="#122036" stroke-width="2.6"/>
+<!-- chemise blanche : col -->
+<path d="M22 45.4 L31 52.6 L27 56.8 L18.6 48.4 Z" fill="#fff" stroke="#122036" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M40 45.4 L31 52.6 L35 56.8 L43.4 48.4 Z" fill="#fff" stroke="#122036" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="31" cy="54.6" r="1" fill="#122036"/>
+<!-- écusson de poitrine -->
+<path d="M41.4 51.6 h6.2 v3.9 c0 2.2 -3.1 4.2 -3.1 4.2 s-3.1 -2 -3.1 -4.2z" fill="#f2c14e" stroke="#122036" stroke-width="1.1"/>
+<circle cx="44.5" cy="54.1" r="1.7" fill="#2e6b3a"/>
+<circle cx="44.5" cy="53.7" r=".55" fill="#fff"/>
+<!-- cou, oreilles, visage -->
+<rect x="27.4" y="39.6" width="7.2" height="8" rx="3" fill="#e8b083" stroke="#122036" stroke-width="1.3"/>
+<circle cx="17" cy="32" r="3.2" fill="#edb98e" stroke="#122036" stroke-width="1.8"/>
+<circle cx="45" cy="32" r="3.2" fill="#edb98e" stroke="#122036" stroke-width="1.8"/>
+<circle cx="31" cy="30" r="13.5" fill="#f3c79c" stroke="#122036" stroke-width="2.2"/>
+<!-- cheveux sur les côtés -->
+<path d="M18.3 27.5 q-1.6 4.5 .8 7.2" stroke="#4a3226" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M43.7 27.5 q1.6 4.5 -.8 7.2" stroke="#4a3226" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<!-- casquette marine -->
+<path d="M17.5 26.8 C17.5 9.4 44.5 9.4 44.5 26.8 Z" fill="#3fae5c" stroke="#122036" stroke-width="2.2"/>
+<path d="M31 11.4 V25.8" stroke="#25703e" stroke-width="1.4"/>
+<!-- écusson de casquette -->
+<g transform="translate(31 18.6)">
+<path d="M0 -3.6 L3.3 -2.3 L3.3 .9 C3.3 3.1 0 4.6 0 4.6 S-3.3 3.1 -3.3 .9 L-3.3 -2.3Z" fill="#f2c14e" stroke="#0d1a2c" stroke-width=".95"/>
+<circle cx="0" cy=".5" r="1.35" fill="#2e6b3a"/>
+<circle cx="0" cy=".1" r=".45" fill="#fff"/>
+</g>
+<!-- visière -->
+<path d="M14.7 25.4 Q31 22.1 47.3 25.4 Q47.5 27.6 45.9 29.5 L16.1 29.5 Q14.5 27.6 14.7 25.4Z" fill="#2b8045" stroke="#0d1a2c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M16.5 26.8 Q31 24.1 45.5 26.8" stroke="#a9e6b8" stroke-width="1" fill="none" opacity=".8"/>
+<!-- sourcils, yeux, sourire -->
+<path d="M23.6 31.4 q2.5 -1.3 4.9 -.3" stroke="#3c2a1d" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<path d="M38.4 31.4 q-2.5 -1.3 -4.9 -.3" stroke="#3c2a1d" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<circle cx="26" cy="34.6" r="1.7" fill="#3c2a1d"/>
+<circle cx="36" cy="34.6" r="1.7" fill="#3c2a1d"/>
+<circle cx="26.5" cy="34" r=".5" fill="#fff"/>
+<circle cx="36.5" cy="34" r=".5" fill="#fff"/>
+<path d="M26 38.4 Q31 42.8 36 38.4" stroke="#3c2a1d" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="21" cy="37.4" r="2" fill="#eda49b" opacity=".5"/>
+<circle cx="41" cy="37.4" r="2" fill="#eda49b" opacity=".5"/>
+</svg><p class="lil" id="tipTxt">Vise bien !</p></div>
 <div id="ctrl">
 <button class="rot" id="rotL" aria-label="Tourner la visée à gauche"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg></button>
 <button id="swing"><span class="lil" id="swingTxt">TOUCHE POUR LANCER LA JAUGE</span><span id="bar"><span id="ticks"></span><span id="fill"></span><span id="last"></span><span id="needle"></span></span></button>
@@ -89,7 +131,7 @@ button:focus-visible{outline:3px solid #ffd23a;outline-offset:2px}
 <p class="lil" style="margin:10px 0 0;color:#ffd23a;font-size:18px;line-height:1.15;text-shadow:0 2px 0 #1d3a2a">Joue et mets la balle dans le trou<br>de la bonne réponse&nbsp;!</p>
 <div class="panel" style="margin-top:12px">
 <div class="lil" style="font-size:17px;color:#1f6b3f">Comment jouer</div>
-<ol><li>Lis la question en haut de l’écran.</li><li>Vise le drapeau de la bonne réponse&nbsp;: touche le terrain ou utilise les flèches.</li><li>Touche le bouton pour lancer la jauge, puis touche encore pour frapper.</li><li>Le moins de points possible&nbsp;! Mauvais trou&nbsp;: <b>+3 points</b>.</li></ol>
+<ol><li>Lis la question en haut de l’écran.</li><li>Vise le drapeau de la bonne réponse&nbsp;: touche le terrain ou utilise les flèches.</li><li>Touche le bouton pour lancer la jauge, puis touche encore pour frapper.</li><li>Le moins de points possible&nbsp;! Un mauvais trou coûte les coups joués <b>+ 3 points</b>.</li></ol>
 </div>
 <button class="btn lil" id="playAll" style="max-width:none;font-size:23px">Commencer la partie</button>
 <div style="margin-top:14px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.95);border:3px solid #1d3a2a;border-radius:20px;box-shadow:0 5px 0 #1d3a2a;padding:10px 12px;width:100%;text-align:left">
@@ -213,7 +255,7 @@ function loadHole(i,retry){
   phase='aim';power=0;gauge(0);lastP=null;$('last').style.opacity=0;
   $('swing').disabled=false;$('swingTxt').textContent='TOUCHE POUR LANCER LA JAUGE';
   drawBall(ball.x,ball.y);drawAim();hud();
-  tip(['Lis les 3 réponses, puis vise le bon drapeau !','Gare au ruisseau !','Chut… concentration !','Ta balle gêne ou elle est sale ?'][i]||'Vise le bon drapeau !');
+  tip(['Lis les 3 réponses, puis vise le bon drapeau !','Gare à l’eau !','Chut… concentration !','Ta balle gêne, ou elle est sale ?'][i]||'Vise le bon drapeau !');
 }
 function startGame(){total=0;loadHole(0);}
 // ---------- aiming input ----------
@@ -297,11 +339,11 @@ function settle(r){
     const c=H.cups[r.cup];
     sink(c,()=>{
       if(r.cup===H.good){
-        total+=strokes;const holePts=holeAcc+strokes;const last=hi===HOLES.length-1;
+        total+=strokes;const holePts=holeAcc+strokes;strokes=0;hud();const last=hi===HOLES.length-1;
         modal(`<div class="lil" style="color:#2bb24c;font-size:15px">BONNE RÉPONSE</div><h2 class="lil">Bravo !</h2><div class="lil pen">Trou ${H.n} : ${holePts} point${holePts>1?'s':''}${holeAcc?` (dont ${holeAcc} avant)`:''}</div><p>${H.bravo}</p>`,
           practice?[{label:'Rejouer ce trou',go:()=>{total=0;loadHole(hi);}},{label:'Accueil',alt:true,go:showHome}]:[{label:last?'Voir mon score':'Trou suivant',go:()=>last?finish():loadHole(hi+1)},{label:'Accueil',alt:true,go:showHome}]);
       }else{
-        const pen=3,played=strokes;total+=played+pen;holeAcc+=played+pen;
+        const pen=3,played=strokes;total+=played+pen;holeAcc+=played+pen;strokes=0;hud();
         modal(`<svg width="70" height="70" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="32" fill="#ff4f5e" stroke="#1d3a2a" stroke-width="3"/><path d="M22 22 L48 48 M48 22 L22 48" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg><h2 class="lil" style="color:#c62828">Raté !</h2><p style="margin-bottom:4px">Ce n’était pas la bonne réponse.</p><div style="text-align:left;background:#eefbea;border:2.5px solid #2bb24c;border-radius:14px;padding:8px 10px;margin:8px 0 10px"><div class="lil" style="color:#1f8a3a;font-size:15px">La bonne réponse est&nbsp;:</div><div style="font-size:14.5px;font-weight:900;line-height:1.3">${esc(answers()[H.good]||'')}</div><div style="font-size:13px;font-weight:800;color:#4d6b57;margin-top:4px;line-height:1.3">${esc(H.bravo)}</div></div><div class="lil pen">${played} coup${played>1?'s':''} joué${played>1?'s':''} + 3 points de pénalité = +${played+pen}</div><p style="font-size:14px">Tu recommences le trou depuis le départ.</p>`,
           [{label:'Recommencer le trou',go:()=>loadHole(hi,true)}]);
       }
